@@ -4,7 +4,7 @@ import { container } from '@sapphire/framework';
 import { ScheduledTask } from '@sapphire/plugin-scheduled-tasks';
 
 @ApplyOptions<ScheduledTask.Options>({
-	pattern: '0 14 * * 5', // every friday at 2:00 PM
+	pattern: '0 18 * * 5', // every friday at 6:00 PM
 	name: 'dagiReset',
 	enabled: true
 })
